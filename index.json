@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "ST",
+  "name": "Sao Tome and Principe"
+ },
+ "at": "2026-12-06T22:47:47Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 1205,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 1205,
+   "bytes": 83906,
+   "south": -0.0122,
+   "north": 1.7254
+  }
+ ],
+ "bytes": 83906,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 435,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 435,
+    "bytes": 29118,
+    "south": -0.0002,
+    "north": 1.6849
+   }
+  ],
+  "bytes": 29118,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-st",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 274
+}
