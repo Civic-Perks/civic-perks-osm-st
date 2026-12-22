@@ -4,7 +4,7 @@
   "iso": "ST",
   "name": "Sao Tome and Principe"
  },
- "at": "2026-12-06T22:47:47Z",
+ "at": "2026-12-22T04:07:07Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -22,19 +22,28 @@
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 435,
   "parts": [
    {
     "file": "cities/part-0001.json",
     "count": 435,
-    "bytes": 29118,
+    "bytes": 29116,
     "south": -0.0002,
     "north": 1.6849
    }
   ],
-  "bytes": 29118,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 29116
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T04:07:07Z",
+  "count": 23,
+  "routes": 0,
+  "parts": 1,
+  "routeParts": 0,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-st",
  "repositoryOf": 1,

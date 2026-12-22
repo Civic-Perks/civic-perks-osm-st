@@ -1,0 +1,30 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "ST",
+  "name": "Sao Tome and Principe"
+ },
+ "at": "2026-12-22T04:07:07Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 23,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 23,
+   "bytes": 2202,
+   "south": 0.0002,
+   "north": 1.6444
+  }
+ ],
+ "bytes": 2202,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 0,
+  "parts": [],
+  "bytes": 0,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
